@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  background-color: #0a0a0f;
+  color: white;
+  overflow: hidden;
+}
+
+canvas {
+  touch-action: none;
+}
+
+* {
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
